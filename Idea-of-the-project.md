@@ -1,1 +1,1 @@
-This program is designed for efficient management of a company's employees and and their salary details.
+This program is designed for efficient management of a company's employees and their salary details.
