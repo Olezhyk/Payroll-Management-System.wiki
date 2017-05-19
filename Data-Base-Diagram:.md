@@ -1,1 +1,1 @@
-![PayrollManagementSystemDiagram.JPEG](Desktop)
+![PayrollManagementSystemDiagram.JPEG](C:\Users\Oleh\Desktop)
