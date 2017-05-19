@@ -1,1 +1,1 @@
-![PayrollManagementSystemDiagram.JPEG](C:\Users\Oleh\Desktop)
+![PayrollManagementSystemDiagram.JPEG](C:\Users\Oleh\Desktop\C#)
