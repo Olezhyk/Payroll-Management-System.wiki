@@ -1,1 +1,1 @@
-(https://github.com/Olezhyk/Payroll-Management-System.wiki.git)![](PayrollManagementSystemDiagram.jpg)
+![DB Model](http://oi66.tinypic.com/23lipp3.jpg)
