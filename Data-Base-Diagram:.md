@@ -1,1 +1,1 @@
-![PayrollManagementSystemDiagram.jpg](https://github.com/Olezhyk/Payroll-Management-System.wiki.git)![](PayrollManagementSystemDiagram.jpg)
+(https://github.com/Olezhyk/Payroll-Management-System.wiki.git)![](PayrollManagementSystemDiagram.jpg)
